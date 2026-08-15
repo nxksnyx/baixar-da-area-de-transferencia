@@ -1,0 +1,8 @@
+BAIXADOR DE IMAGENS
+
+1. Copie uma imagem (por exemplo, com Ctrl+C no navegador).
+2. Abra "Abrir Baixador de Imagens.bat".
+3. Na janelinha, pressione Ctrl+V.
+4. Escolha a pasta, escreva o nome e clique em Salvar.
+
+Tambem e possivel clicar no botao da janela.
